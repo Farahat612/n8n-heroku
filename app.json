@@ -20,9 +20,13 @@
         "description": "Set the n8n encryption key to a static value to avoid Heroku overriding it (causing authentication to fail).",
         "value": "change-me-to-something-else"
       },
-      "WEBHOOK_URL": {
-        "description": "Replace <appname> with your Heroku application name. This will ensure the correct webhook URLs are being shown in n8n.",
+      "N8N_WEBHOOK_URL": {
+        "description": "Set this to the public URL for the instance. Replace <appname> with your Heroku application name, or override it with your custom domain after deployment.",
         "value": "https://<appname>.herokuapp.com"
+      },
+      "N8N_PROXY_HOPS": {
+        "description": "Trust the Heroku router's proxy headers when generating public URLs.",
+        "value": "1"
       },
       "DB_POSTGRESDB_SSL_REJECT_UNAUTHORIZED": {
         "description": "SSL is required to connect to Postgres on Heroku",
